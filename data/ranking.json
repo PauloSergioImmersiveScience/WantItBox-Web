@@ -1,1 +1,243 @@
-
+{
+  "current": [
+    [
+      "Brinquedos e Hobbies",
+      118.0
+    ],
+    [
+      "Ingressos",
+      96.0
+    ],
+    [
+      "Arte, Papelaria e Armarinho",
+      66.0
+    ],
+    [
+      "Indústria e Comércio",
+      64.0
+    ],
+    [
+      "Livros, Revistas e Comics",
+      63.0
+    ],
+    [
+      "Calçados, Roupas e Bolsas",
+      62.0
+    ],
+    [
+      "Joias e Relógios",
+      62.0
+    ],
+    [
+      "Festas e Lembrancinhas",
+      62.0
+    ],
+    [
+      "Games",
+      58.0
+    ],
+    [
+      "Informática",
+      57.0
+    ],
+    [
+      "Celulares e Telefones",
+      56.0
+    ],
+    [
+      "Câmeras e Acessórios",
+      55.0
+    ],
+    [
+      "Acessórios para Veículos",
+      51.0
+    ],
+    [
+      "Música, Filmes e Seriados",
+      47.0
+    ],
+    [
+      "Instrumentos Musicais",
+      45.0
+    ],
+    [
+      "Antiguidades e Coleções",
+      45.0
+    ],
+    [
+      "Eletrônicos, Áudio e Vídeo",
+      41.0
+    ],
+    [
+      "Construção",
+      39.0
+    ],
+    [
+      "Alimentos e Bebidas",
+      38.0
+    ],
+    [
+      "Ferramentas",
+      35.0
+    ],
+    [
+      "Mais Categorias",
+      34.0
+    ],
+    [
+      "Agro",
+      31.0
+    ],
+    [
+      "Casa, Móveis e Decoração",
+      29.0
+    ],
+    [
+      "Esportes e Fitness",
+      28.0
+    ],
+    [
+      "Eletrodomésticos",
+      28.0
+    ],
+    [
+      "Saúde",
+      19.0
+    ],
+    [
+      "Beleza e Cuidado Pessoal",
+      18.0
+    ],
+    [
+      "Bebês",
+      15.0
+    ],
+    [
+      "Pet Shop",
+      11.0
+    ]
+  ],
+  "previous": [
+    [
+      "Games",
+      153.0
+    ],
+    [
+      "Eletrodomésticos",
+      66.0
+    ],
+    [
+      "Eletrônicos, Áudio e Vídeo",
+      59.0
+    ],
+    [
+      "Celulares e Telefones",
+      51.0
+    ],
+    [
+      "Casa, Móveis e Decoração",
+      34.0
+    ],
+    [
+      "Joias e Relógios",
+      34.0
+    ],
+    [
+      "Beleza e Cuidado Pessoal",
+      32.0
+    ],
+    [
+      "Alimentos e Bebidas",
+      32.0
+    ],
+    [
+      "Informática",
+      32.0
+    ],
+    [
+      "Música, Filmes e Seriados",
+      25.0
+    ],
+    [
+      "Calçados, Roupas e Bolsas",
+      24.0
+    ],
+    [
+      "Mais Categorias",
+      24.0
+    ],
+    [
+      "Instrumentos Musicais",
+      22.0
+    ],
+    [
+      "Construção",
+      22.0
+    ],
+    [
+      "Câmeras e Acessórios",
+      18.0
+    ],
+    [
+      "Esportes e Fitness",
+      15.0
+    ],
+    [
+      "Ferramentas",
+      14.0
+    ],
+    [
+      "Bebês",
+      12.0
+    ],
+    [
+      "Agro",
+      12.0
+    ],
+    [
+      "Indústria e Comércio",
+      9.0
+    ],
+    [
+      "Pet Shop",
+      8.0
+    ],
+    [
+      "Arte, Papelaria e Armarinho",
+      7.0
+    ],
+    [
+      "Acessórios para Veículos",
+      7.0
+    ],
+    [
+      "Saúde",
+      7.0
+    ],
+    [
+      "Livros, Revistas e Comics",
+      -4.0
+    ],
+    [
+      "Ingressos",
+      -5.0
+    ],
+    [
+      "Antiguidades e Coleções",
+      -15.0
+    ],
+    [
+      "Brinquedos e Hobbies",
+      -20.0
+    ],
+    [
+      "Festas e Lembrancinhas",
+      -20.0
+    ]
+  ],
+  "current_start": "2026-12-01",
+  "current_end": "2026-12-04",
+  "previous_start": "2026-11-01",
+  "previous_end": "2026-11-30",
+  "updated": "2026-12-04T18:03:28.821626-03:00"
+}
